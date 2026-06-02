@@ -1,7 +1,7 @@
 const http = require('http');
 const https = require('https');
 
-const API_KEY = process.env.ANTHROPIC_API_KEY || '';
+const API_KEY = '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';
 const PORT = process.env.PORT || 3000;
 
 function callClaude(system, messages, cb) {
